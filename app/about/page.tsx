@@ -8,8 +8,8 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <div className="mx-auto max-w-2xl px-4 py-14">
-      <h1 className="mb-6 text-3xl font-extrabold text-brand-dark">About MyHandKit</h1>
-      <div className="space-y-4 leading-relaxed text-gray-700">
+      <h1 className="mb-6 text-3xl font-extrabold text-ink">About MyHandKit</h1>
+      <div className="space-y-4 leading-relaxed text-ink/70">
         <p>
           MyHandKit is a collection of free, simple, and fast online tools
           designed to help with everyday tasks. From calculating tips and

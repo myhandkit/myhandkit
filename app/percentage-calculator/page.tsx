@@ -13,10 +13,10 @@ export default function PercentageCalculatorPage() {
   return (
     <ToolPageLayout>
     <div className="mx-auto max-w-3xl px-4 py-2">
-      <h1 className="mb-2 text-center text-3xl font-extrabold text-brand-dark">
+      <h1 className="mb-2 text-center text-3xl font-extrabold text-ink">
         Percentage Calculator
       </h1>
-      <p className="mb-8 text-center text-gray-500">
+      <p className="mb-8 text-center text-ink/50">
         Solve any percentage calculation quickly and accurately.
       </p>
 
@@ -26,8 +26,8 @@ export default function PercentageCalculatorPage() {
         <AdSlot variant="square" />
       </div>
 
-      <div className="mx-auto mt-2 max-w-2xl text-gray-700">
-        <h2 className="mb-3 text-xl font-bold text-brand-dark">
+      <div className="mx-auto mt-2 max-w-2xl text-ink/70">
+        <h2 className="mb-3 text-xl font-bold text-ink">
           How to Use This Percentage Calculator
         </h2>
         <p className="mb-4 leading-relaxed">
@@ -37,25 +37,25 @@ export default function PercentageCalculatorPage() {
           Enter your numbers and the result updates instantly.
         </p>
 
-        <h2 className="mb-3 mt-6 text-xl font-bold text-brand-dark">
+        <h2 className="mb-3 mt-6 text-xl font-bold text-ink">
           Frequently Asked Questions
         </h2>
         <div className="space-y-4">
           <div>
-            <h3 className="font-semibold text-brand-dark">
+            <h3 className="font-semibold text-ink">
               How do I calculate a percentage increase?
             </h3>
-            <p className="text-gray-600">
+            <p className="text-ink/60">
               Use the &quot;% Change&quot; tab, enter the original value in
               the first box and the new value in the second box. A positive
               result means an increase, a negative result means a decrease.
             </p>
           </div>
           <div>
-            <h3 className="font-semibold text-brand-dark">
+            <h3 className="font-semibold text-ink">
               What is the formula for percentage of a number?
             </h3>
-            <p className="text-gray-600">
+            <p className="text-ink/60">
               To find X% of Y, multiply Y by X and divide by 100. For
               example, 20% of 150 is (20 &times; 150) / 100 = 30.
             </p>

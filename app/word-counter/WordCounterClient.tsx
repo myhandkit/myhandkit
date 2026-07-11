@@ -24,13 +24,13 @@ export default function WordCounterClient() {
   }, [text]);
 
   return (
-    <div className="mx-auto max-w-2xl rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
+    <div className="mx-auto max-w-2xl rounded-none border border-ink/15 bg-white p-6 ">
       <textarea
         value={text}
         onChange={(e) => setText(e.target.value)}
         placeholder="Start typing or paste your text here..."
         rows={10}
-        className="w-full resize-y rounded-xl border-2 border-gray-200 p-4 text-base outline-none focus:border-brand"
+        className="w-full resize-y rounded-none border-2 border-ink/15 p-4 text-base outline-none focus:border-brand"
       />
 
       <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
@@ -47,9 +47,9 @@ export default function WordCounterClient() {
 
 function Stat({ label, value }: { label: string; value: number | string }) {
   return (
-    <div className="rounded-xl bg-blue-50 p-4 text-center">
+    <div className="rounded-none border-l-2 border-brand bg-ink/[0.04] p-4 text-center">
       <div className="text-2xl font-extrabold text-brand">{value}</div>
-      <div className="text-xs font-medium text-gray-500">{label}</div>
+      <div className="text-xs font-medium text-ink/50">{label}</div>
     </div>
   );
 }

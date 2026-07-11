@@ -8,11 +8,11 @@ export const metadata: Metadata = {
 export default function PrivacyPolicyPage() {
   return (
     <div className="mx-auto max-w-2xl px-4 py-14">
-      <h1 className="mb-6 text-3xl font-extrabold text-brand-dark">Privacy Policy</h1>
-      <div className="space-y-4 leading-relaxed text-gray-700">
+      <h1 className="mb-6 text-3xl font-extrabold text-ink">Privacy Policy</h1>
+      <div className="space-y-4 leading-relaxed text-ink/70">
         <p>Last updated: {new Date().getFullYear()}</p>
 
-        <h2 className="mt-6 text-lg font-bold text-brand-dark">Introduction</h2>
+        <h2 className="mt-6 text-lg font-bold text-ink">Introduction</h2>
         <p>
           MyHandKit (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;)
           operates this website. This page informs you of our policies
@@ -20,7 +20,7 @@ export default function PrivacyPolicyPage() {
           you use our website.
         </p>
 
-        <h2 className="mt-6 text-lg font-bold text-brand-dark">
+        <h2 className="mt-6 text-lg font-bold text-ink">
           Information We Collect
         </h2>
         <p>
@@ -29,7 +29,7 @@ export default function PrivacyPolicyPage() {
           tools (such as passwords generated or text entered).
         </p>
 
-        <h2 className="mt-6 text-lg font-bold text-brand-dark">
+        <h2 className="mt-6 text-lg font-bold text-ink">
           Cookies and Advertising
         </h2>
         <p>
@@ -42,7 +42,7 @@ export default function PrivacyPolicyPage() {
           personalized advertising by visiting Google Ads Settings.
         </p>
 
-        <h2 className="mt-6 text-lg font-bold text-brand-dark">
+        <h2 className="mt-6 text-lg font-bold text-ink">
           Analytics
         </h2>
         <p>
@@ -51,7 +51,7 @@ export default function PrivacyPolicyPage() {
           such as your IP address, browser type, and pages visited.
         </p>
 
-        <h2 className="mt-6 text-lg font-bold text-brand-dark">
+        <h2 className="mt-6 text-lg font-bold text-ink">
           Changes to This Policy
         </h2>
         <p>
@@ -59,7 +59,7 @@ export default function PrivacyPolicyPage() {
           you of any changes by posting the new Privacy Policy on this page.
         </p>
 
-        <h2 className="mt-6 text-lg font-bold text-brand-dark">Contact Us</h2>
+        <h2 className="mt-6 text-lg font-bold text-ink">Contact Us</h2>
         <p>
           If you have any questions about this Privacy Policy, please contact
           us through our Contact page.

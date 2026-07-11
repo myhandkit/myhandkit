@@ -19,7 +19,7 @@ export default function AdSlot({ variant = "banner", className = "" }: AdSlotPro
 
   return (
     <div
-      className={`mx-auto flex items-center justify-center rounded-lg border border-dashed border-gray-300 bg-gray-50 text-xs font-medium text-gray-400 ${sizeClasses} ${className}`}
+      className={`mx-auto flex items-center justify-center border border-dashed border-ink/20 bg-ink/[0.03] font-mono text-[10px] uppercase tracking-widest text-ink/30 ${sizeClasses} ${className}`}
       aria-hidden="true"
     >
       Ad Space

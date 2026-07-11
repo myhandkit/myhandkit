@@ -50,8 +50,8 @@ export default function PasswordGeneratorClient() {
       : "Weak";
 
   return (
-    <div className="mx-auto max-w-md rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
-      <div className="mb-5 flex items-center gap-2 rounded-xl border-2 border-gray-200 p-3">
+    <div className="mx-auto max-w-md rounded-none border border-ink/15 bg-white p-6 ">
+      <div className="mb-5 flex items-center gap-2 rounded-none border-2 border-ink/15 p-3">
         <input
           readOnly
           value={password}
@@ -61,14 +61,14 @@ export default function PasswordGeneratorClient() {
         <button
           onClick={copyToClipboard}
           disabled={!password}
-          className="rounded-lg bg-gray-100 px-3 py-1.5 text-sm font-semibold text-gray-700 transition hover:bg-gray-200 disabled:opacity-40"
+          className="rounded-none bg-gray-100 px-3 py-1.5 text-sm font-semibold text-ink/70 transition hover:bg-gray-200 disabled:opacity-40"
         >
           {copied ? "Copied!" : "Copy"}
         </button>
       </div>
 
       <div className="mb-5">
-        <div className="mb-2 flex justify-between text-sm font-semibold text-gray-600">
+        <div className="mb-2 flex justify-between text-sm font-semibold text-ink/60">
           <span>Password Length</span>
           <span>{length}</span>
         </div>
@@ -83,7 +83,7 @@ export default function PasswordGeneratorClient() {
       </div>
 
       <div className="mb-5 space-y-3">
-        <label className="flex items-center gap-3 text-sm font-medium text-gray-700">
+        <label className="flex items-center gap-3 text-sm font-medium text-ink/70">
           <input
             type="checkbox"
             checked={useUpper}
@@ -92,7 +92,7 @@ export default function PasswordGeneratorClient() {
           />
           Include Uppercase Letters (A-Z)
         </label>
-        <label className="flex items-center gap-3 text-sm font-medium text-gray-700">
+        <label className="flex items-center gap-3 text-sm font-medium text-ink/70">
           <input
             type="checkbox"
             checked={useNumbers}
@@ -101,7 +101,7 @@ export default function PasswordGeneratorClient() {
           />
           Include Numbers (0-9)
         </label>
-        <label className="flex items-center gap-3 text-sm font-medium text-gray-700">
+        <label className="flex items-center gap-3 text-sm font-medium text-ink/70">
           <input
             type="checkbox"
             checked={useSymbols}
@@ -114,13 +114,13 @@ export default function PasswordGeneratorClient() {
 
       <button
         onClick={generate}
-        className="mb-4 w-full rounded-xl bg-brand py-3.5 font-bold text-white transition hover:opacity-90"
+        className="mb-4 w-full rounded-none bg-brand py-3.5 font-bold text-white transition hover:opacity-90"
       >
         Generate Password
       </button>
 
       {password && (
-        <div className="text-center text-sm font-semibold text-gray-500">
+        <div className="text-center text-sm font-semibold text-ink/50">
           Strength: <span className="text-brand">{strength}</span>
         </div>
       )}

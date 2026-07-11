@@ -13,10 +13,10 @@ export default function AgeCalculatorPage() {
   return (
     <ToolPageLayout>
     <div className="mx-auto max-w-3xl px-4 py-2">
-      <h1 className="mb-2 text-center text-3xl font-extrabold text-brand-dark">
+      <h1 className="mb-2 text-center text-3xl font-extrabold text-ink">
         Age Calculator
       </h1>
-      <p className="mb-8 text-center text-gray-500">
+      <p className="mb-8 text-center text-ink/50">
         Find out exactly how old you are, down to the day.
       </p>
 
@@ -26,8 +26,8 @@ export default function AgeCalculatorPage() {
         <AdSlot variant="square" />
       </div>
 
-      <div className="mx-auto mt-2 max-w-2xl text-gray-700">
-        <h2 className="mb-3 text-xl font-bold text-brand-dark">
+      <div className="mx-auto mt-2 max-w-2xl text-ink/70">
+        <h2 className="mb-3 text-xl font-bold text-ink">
           How to Use This Age Calculator
         </h2>
         <p className="mb-4 leading-relaxed">
@@ -38,25 +38,25 @@ export default function AgeCalculatorPage() {
           birthday.
         </p>
 
-        <h2 className="mb-3 mt-6 text-xl font-bold text-brand-dark">
+        <h2 className="mb-3 mt-6 text-xl font-bold text-ink">
           Frequently Asked Questions
         </h2>
         <div className="space-y-4">
           <div>
-            <h3 className="font-semibold text-brand-dark">
+            <h3 className="font-semibold text-ink">
               How is age calculated exactly?
             </h3>
-            <p className="text-gray-600">
+            <p className="text-ink/60">
               Age is calculated by finding the difference between your date
               of birth and today&apos;s date, accounting for the exact number
               of days in each month and leap years.
             </p>
           </div>
           <div>
-            <h3 className="font-semibold text-brand-dark">
+            <h3 className="font-semibold text-ink">
               Why would I need to know my age in days or weeks?
             </h3>
-            <p className="text-gray-600">
+            <p className="text-ink/60">
               Knowing your age in total days or weeks can be useful for
               milestone celebrations, medical calculations, or just for fun.
             </p>

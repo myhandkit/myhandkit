@@ -75,16 +75,16 @@ export default function AgeCalculatorClient() {
   };
 
   return (
-    <div className="mx-auto max-w-md rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
+    <div className="mx-auto max-w-md rounded-none border border-ink/15 bg-white p-6 ">
       <div className="mb-5">
-        <label className="mb-1.5 block text-sm font-semibold text-gray-600">
+        <label className="mb-1.5 block text-sm font-semibold text-ink/60">
           Date of Birth
         </label>
         <input
           type="date"
           value={dob}
           onChange={(e) => setDob(e.target.value)}
-          className="w-full rounded-xl border-2 border-gray-200 px-4 py-3 text-lg outline-none focus:border-brand"
+          className="w-full rounded-none border-2 border-ink/15 px-4 py-3 text-lg outline-none focus:border-brand"
         />
       </div>
 
@@ -92,31 +92,31 @@ export default function AgeCalculatorClient() {
 
       <button
         onClick={calculateAge}
-        className="mb-5 w-full rounded-xl bg-brand py-3.5 font-bold text-white transition hover:opacity-90"
+        className="mb-5 w-full rounded-none bg-brand py-3.5 font-bold text-white transition hover:opacity-90"
       >
         Calculate Age
       </button>
 
       {results && (
-        <div className="rounded-xl bg-blue-50 p-5">
+        <div className="rounded-none border-l-2 border-brand bg-ink/[0.04] p-5">
           <div className="mb-4 text-center text-2xl font-extrabold text-brand">
             {results.years} years, {results.months} months, {results.days} days
           </div>
-          <div className="mb-2.5 flex justify-between text-sm text-gray-600">
+          <div className="mb-2.5 flex justify-between text-sm text-ink/60">
             <span>Total Months</span>
-            <span className="font-bold text-brand-dark">
+            <span className="font-bold text-ink">
               {results.totalMonths.toLocaleString()}
             </span>
           </div>
-          <div className="mb-2.5 flex justify-between text-sm text-gray-600">
+          <div className="mb-2.5 flex justify-between text-sm text-ink/60">
             <span>Total Weeks</span>
-            <span className="font-bold text-brand-dark">
+            <span className="font-bold text-ink">
               {results.totalWeeks.toLocaleString()}
             </span>
           </div>
-          <div className="mb-2.5 flex justify-between text-sm text-gray-600">
+          <div className="mb-2.5 flex justify-between text-sm text-ink/60">
             <span>Total Days</span>
-            <span className="font-bold text-brand-dark">
+            <span className="font-bold text-ink">
               {results.totalDays.toLocaleString()}
             </span>
           </div>
