@@ -31,6 +31,18 @@ const tools = [
     description: "Solve any percentage calculation in seconds.",
     spec: "PCT / CALC",
   },
+  {
+    href: "/unit-converter",
+    title: "Unit Converter",
+    description: "Convert length, weight, and temperature instantly.",
+    spec: "UNIT / CONV",
+  },
+  {
+    href: "/bmi-calculator",
+    title: "BMI Calculator",
+    description: "Calculate your Body Mass Index in metric or imperial.",
+    spec: "BMI / CALC",
+  },
 ];
 
 export default function Home() {
