@@ -23,6 +23,7 @@ const monoFont = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://myhandkit.com"),
   title: {
     default: "MyHandKit - Free Online Tools & Calculators",
     template: "%s | MyHandKit",
